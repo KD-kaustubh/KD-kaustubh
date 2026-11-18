@@ -20,6 +20,8 @@
 - 🎓 Pursuing **BS in Data Science & Applications** at **IIT Madras**
 - 💻 Software Developer Intern at **Sudha Gopalakrishnan Brain Centre, IIT Madras**
 - 🤖 Building **AI/RAG systems, ML applications, and backend services**
+- 🏠 Built **PG Manager** — rent, day-based electricity split, cash and UPI payments, deposit settlement and a public booking page for PGs and hostels (Next.js, Supabase, Razorpay)
+- 🛠️ Built **DevPilot MCP** — chat with a code repository through 18 safe MCP tools, with approval before any change
 - 🎓 Rebuilt & upgraded an **IITM BS Degree Assistant** — a RAG chatbot over the Sep 2026 grading document, student handbook & course docs, with multi-LLM fallback (OpenAI, Gemini, Groq), deployed on Streamlit
 - 📄 Built a **Research Paper RAG Assistant** with PDF upload, FAISS retrieval, Gemini, FastAPI & Streamlit
 - 🧮 Built an **AI Data Analyst Agent** with structured LLM tool calling, multi-step reasoning, grounding validation, FastAPI & Streamlit
@@ -55,9 +57,39 @@
 
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
-| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, SQLite, Redis, Celery | [GitHub](https://github.com/KD-kaustubh/examination-management-portal_v2) |
-| **QuizMaster Platform** | Role-based quiz platform with authentication, timed tests, scheduling and performance analytics | Flask, Vue.js, SQLite | [Live](https://quizmaster-application.onrender.com) |
-| **Vehicle Parking Management** | Parking management system with real-time slot tracking, REST APIs, reservations and automated billing | Flask, Vue.js, SQLAlchemy, SQLite | [Live](https://vehicle-parking-app-6vcv.onrender.com) |
+| **PG Manager** | Software for running a PG or hostel — rent and the room's electricity split by the days each person stayed, UPI payments through Razorpay, cash and part payments recorded by managers, move-out deposit settlement checked in the database, complaints, menu and notices, and a public page to book a visit; Postgres row-level security keeps every PG's data apart | Next.js, TypeScript, Supabase, PostgreSQL, Razorpay, Tailwind | [GitHub](https://github.com/KD-kaustubh/pg-manager) |
+| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, SQLite, Redis, Celery | Private · [code on request](mailto:kaustubhdwivedi100@gmail.com?subject=Code%20access%3A%20Examination%20Management%20Portal) |
+| **QuizMaster Platform** | Role-based quiz platform with authentication, timed tests, scheduling and performance analytics | Flask, Vue.js, SQLite | [Live](https://quizmaster-application.onrender.com) · [GitHub](https://github.com/KD-kaustubh/Quizmaster_Application) |
+| **Vehicle Parking Management** | Parking management system with real-time slot tracking, REST APIs, reservations and automated billing | Flask, Vue.js, SQLAlchemy, SQLite | [Live](https://vehicle-parking-app-6vcv.onrender.com) · [GitHub](https://github.com/KD-kaustubh/APP_DEV_2-PROJECT) |
+| **Brain Atlas** | Interactive 3D atlas of the human brain — 139 selectable structures across 9 regions, hover to name what is under the pointer, and search across 308 named concepts | React, Three.js, TypeScript, shadcn/ui, Vercel | [Live](https://brain-atlas-ivory.vercel.app/) · [GitHub](https://github.com/KD-kaustubh/BRAIN-ATLAS) |
+
+### 🛠️ Developer Tools & AI Infrastructure
+
+| Project | Description | Tech | Link |
+| --- | --- | --- | --- |
+| **DevPilot MCP** | Chat with a code repository and watch exactly what the AI does — 18 safe MCP tools to read, search and inspect a repo, with approval before any file change or test run; ships with a local web UI (DevPilot Studio) | Python, MCP, GitHub API, pytest | [GitHub](https://github.com/KD-kaustubh/devpilot-mcp) |
+| **LLM API Gateway** | One authenticated, rate-limited API in front of Groq and Gemini, with retries, response caching, usage tracking and Prometheus metrics, in a hardened Docker image | FastAPI, Pydantic, SQLite, Docker, Prometheus | [GitHub](https://github.com/KD-kaustubh/LLM-API-GATEWAY) |
+| **GenOps AI** | One control plane for ML and LLM workloads — model registry with MLflow lineage, drift monitoring, and LLM latency, error and cost tracking by model and team | FastAPI, PostgreSQL, MLflow, Prometheus, Docker | Private · [code on request](mailto:kaustubhdwivedi100@gmail.com?subject=Code%20access%3A%20GenOps%20AI) |
+| **Observable Incident Agent** | AI incident-response agent with full OTLP tracing, a receipt-driven state machine, approval flows and replay | JavaScript, OpenTelemetry | [GitHub](https://github.com/KD-kaustubh/incident-agent) |
+
+<details>
+<summary><b>📁 More projects</b></summary>
+
+<br/>
+
+| Project | What it is | Link |
+| --- | --- | --- |
+| **Gemini MCP Notes Assistant** | Hands-on MCP project: Gemini decides which MCP tool to call for a notes assistant | [GitHub](https://github.com/KD-kaustubh/mcp-learning) |
+| **Customer Churn Prediction** | Notebook and Flask API behind the live churn predictor | [GitHub](https://github.com/KD-kaustubh/churn-predictor-api) |
+| **Brain Tumor Detection CNN** | Notebook and app behind the live tumor classifier | [GitHub](https://github.com/KD-kaustubh/Brain-Tumor-Detection-CNN) |
+| **Olist Sales Analytics Dashboard** | Source for the live dashboard | [GitHub](https://github.com/KD-kaustubh/sales-analytics-dashboard) |
+| **Automated CSV Analysis** | Summary statistics, missing values, correlations, outliers and clustering for any CSV, with charts | [GitHub](https://github.com/KD-kaustubh/Tds-project-2) |
+| **Data Analysis Project** | Tools in Data Science course project | [GitHub](https://github.com/KD-kaustubh/Tds-project-1) |
+| **TDS Telegram Bot** | Tools in Data Science course project | [GitHub](https://github.com/KD-kaustubh/tds-telegram-bot) |
+| **Tic-Tac-Toe** | Browser game in HTML, CSS and JavaScript | [GitHub](https://github.com/KD-kaustubh/Game-TIC-TAC-TOE) |
+| **Hangman** | Browser game in HTML, CSS and JavaScript | [GitHub](https://github.com/KD-kaustubh/HANGMAN_game) |
+
+</details>
 
 ---
 
@@ -80,6 +112,7 @@ Working on software systems for neuroscience research workflows, including:
 ### 🐍 Programming & Data
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -109,6 +142,10 @@ Working on software systems for neuroscience research workflows, including:
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
@@ -116,6 +153,9 @@ Working on software systems for neuroscience research workflows, including:
 
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat&logo=supabase&logoColor=3ECF8E)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat&logo=razorpay&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
