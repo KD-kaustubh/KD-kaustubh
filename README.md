@@ -18,9 +18,10 @@
 <br/>
 
 - 🎓 Pursuing **BS in Data Science & Applications** at **IIT Madras**
-- 💻 Software Developer Intern at **Sudha Gopalakrishnan Brain Centre, IIT Madras**
+- 💻 Software Developer Intern at **Sudha Gopalakrishnan Brain Centre, IIT Madras** (May – Oct 2026)
 - 🤖 Building **AI/RAG systems, ML applications, and backend services**
 - 🏠 Built **PG Manager** — rent, day-based electricity split, cash and UPI payments, deposit settlement and a public booking page for PGs and hostels (Next.js, Supabase, Razorpay)
+- 🏗️ Built **Plumbline** for the Kaya AI Grand Challenge 2026 — a vision LLM reads site photos and deterministic rules check them against purchase orders, served over MCP
 - 🛠️ Built **DevPilot MCP** — chat with a code repository through 18 safe MCP tools, with approval before any change
 - 🎓 Rebuilt & upgraded an **IITM BS Degree Assistant** — a RAG chatbot over the Sep 2026 grading document, student handbook & course docs, with multi-LLM fallback (OpenAI, Gemini, Groq), deployed on Streamlit
 - 📄 Built a **Research Paper RAG Assistant** with PDF upload, FAISS retrieval, Gemini, FastAPI & Streamlit
@@ -40,6 +41,7 @@
 
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
+| **Plumbline** | Verification agent for construction deliveries (Kaya AI Grand Challenge 2026) — a vision LLM reads nameplates, packing slips and room signs into a fixed schema, deterministic rules check them against purchase orders, submittals and equipment schedules, a ledger totals split deliveries, and anything under 0.75 confidence goes to a person; 34/35 on a held-out eval set | Python, Anthropic/OpenAI/Groq vision, MCP, Starlette, SQLite, React, TypeScript | [GitHub](https://github.com/KD-kaustubh/plumbline) |
 | **AI Data Analyst Agent** | Upload a CSV/XLSX and ask questions in plain English — a bounded agent picks from a fixed set of Pandas tools via structured LLM tool calling, runs the real computation, and grounds its answer in the verified result, with follow-up conversation support | Python, FastAPI, Streamlit, Pandas, Groq, Gemini, Docker | [GitHub](https://github.com/KD-kaustubh/AI-DATA-ANALYST-AGENT) · [Live Demo](https://ai-data-analyst-ui-tfvu.onrender.com) |
 | **IITM BS Degree Assistant** | RAG chatbot for IITM BS students — an LLM router sends each question to the right course documents or a ChromaDB search over the current grading document and handbook, with grading formulas for all 57 courses, grounded answers, follow-up support and automatic fallback across OpenAI (AI Pipe), Gemini and Groq | Python, LangChain, ChromaDB, OpenAI, Gemini, Groq, Streamlit | [GitHub](https://github.com/KD-kaustubh/Chatbot-RAG) · [Live Demo](https://chatbot-rag-a2fhptorpybnshppovni3r.streamlit.app/) |
 | **RAG Research Assistant** | Research-paper Q&A system with PDF upload, document cleaning, semantic chunking, FAISS retrieval, grounded Gemini answers, source/page citations, session memory, FastAPI & Streamlit | Python, FastAPI, Streamlit, FAISS, Gemini, Docker | [GitHub](https://github.com/KD-kaustubh/RAG-RESEARCH-ASSISTANT) · [Live Demo](https://rag-ui-cbjo.onrender.com) |
@@ -58,7 +60,7 @@
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
 | **PG Manager** | Software for running a PG or hostel — rent and the room's electricity split by the days each person stayed, UPI payments through Razorpay, cash and part payments recorded by managers, move-out deposit settlement checked in the database, complaints, menu and notices, and a public page to book a visit; Postgres row-level security keeps every PG's data apart | Next.js, TypeScript, Supabase, PostgreSQL, Razorpay, Tailwind | [GitHub](https://github.com/KD-kaustubh/pg-manager) |
-| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, SQLite, Redis, Celery | Private · [code on request](mailto:kaustubhdwivedi100@gmail.com?subject=Code%20access%3A%20Examination%20Management%20Portal) |
+| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, SQLite, Redis, Celery | [GitHub](https://github.com/KD-kaustubh/examination-management-portal_v2) |
 | **QuizMaster Platform** | Role-based quiz platform with authentication, timed tests, scheduling and performance analytics | Flask, Vue.js, SQLite | [Live](https://quizmaster-application.onrender.com) · [GitHub](https://github.com/KD-kaustubh/Quizmaster_Application) |
 | **Vehicle Parking Management** | Parking management system with real-time slot tracking, REST APIs, reservations and automated billing | Flask, Vue.js, SQLAlchemy, SQLite | [Live](https://vehicle-parking-app-6vcv.onrender.com) · [GitHub](https://github.com/KD-kaustubh/APP_DEV_2-PROJECT) |
 | **Brain Atlas** | Interactive 3D atlas of the human brain — 139 selectable structures across 9 regions, hover to name what is under the pointer, and search across 308 named concepts | React, Three.js, TypeScript, shadcn/ui, Vercel | [Live](https://brain-atlas-ivory.vercel.app/) · [GitHub](https://github.com/KD-kaustubh/BRAIN-ATLAS) |
@@ -97,13 +99,15 @@
 
 ### Software Developer Intern — Sudha Gopalakrishnan Brain Centre, IIT Madras
 
-Working on software systems for neuroscience research workflows, including:
+*May 2026 – Oct 2026*
 
-- Developing and integrating full-stack plugins for research visualization and analysis
-- Building frontend/backend integrations for brain-image analysis workflows
-- Working with REST APIs, image processing, registration/alignment and visualization
-- Integrating machine-learning classification workflows into research tools
-- Debugging and improving existing production-oriented research software
+Worked on software systems for neuroscience research workflows, including:
+
+- Developed and integrated full-stack plugins for research visualization and analysis
+- Built frontend/backend integrations for brain-image analysis workflows
+- Worked with REST APIs, image processing, registration/alignment and visualization
+- Integrated machine-learning classification workflows into research tools
+- Debugged and improved existing production-oriented research software
 
 ---
 
