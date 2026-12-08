@@ -60,7 +60,7 @@
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
 | **PG Manager** | Software for running a PG or hostel — rent and the room's electricity split by the days each person stayed, UPI payments through Razorpay, cash and part payments recorded by managers, move-out deposit settlement checked in the database, complaints, menu and notices, and a public page to book a visit; Postgres row-level security keeps every PG's data apart | Next.js, TypeScript, Supabase, PostgreSQL, Razorpay, Tailwind | [GitHub](https://github.com/KD-kaustubh/pg-manager) |
-| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, SQLite, Redis, Celery | [GitHub](https://github.com/KD-kaustubh/examination-management-portal_v2) |
+| **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, PostgreSQL, Redis, Celery | [Live](https://emp-portal-1i4w.onrender.com) · [GitHub](https://github.com/KD-kaustubh/examination-management-portal_v2) |
 | **QuizMaster Platform** | Role-based quiz platform with authentication, timed tests, scheduling and performance analytics | Flask, Vue.js, SQLite | [Live](https://quizmaster-application.onrender.com) · [GitHub](https://github.com/KD-kaustubh/Quizmaster_Application) |
 | **Vehicle Parking Management** | Parking management system with real-time slot tracking, REST APIs, reservations and automated billing | Flask, Vue.js, SQLAlchemy, SQLite | [Live](https://vehicle-parking-app-6vcv.onrender.com) · [GitHub](https://github.com/KD-kaustubh/APP_DEV_2-PROJECT) |
 | **Brain Atlas** | Interactive 3D atlas of the human brain — 139 selectable structures across 9 regions, hover to name what is under the pointer, and search across 308 named concepts | React, Three.js, TypeScript, shadcn/ui, Vercel | [Live](https://brain-atlas-ivory.vercel.app/) · [GitHub](https://github.com/KD-kaustubh/BRAIN-ATLAS) |
@@ -141,6 +141,7 @@ Worked on software systems for neuroscience research workflows, including:
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat&logo=swagger&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
 
 ### 🌐 Frontend
 
@@ -157,6 +158,7 @@ Worked on software systems for neuroscience research workflows, including:
 
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat&logo=supabase&logoColor=3ECF8E)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat&logo=razorpay&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
