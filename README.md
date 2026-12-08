@@ -20,7 +20,7 @@
 - 🎓 Pursuing **BS in Data Science & Applications** at **IIT Madras**
 - 💻 Software Developer Intern at **Sudha Gopalakrishnan Brain Centre, IIT Madras** (May – Oct 2026)
 - 🤖 Building **AI/RAG systems, ML applications, and backend services**
-- 🏠 Built **PG Manager** — rent, day-based electricity split, cash and UPI payments, deposit settlement and a public booking page for PGs and hostels (Next.js, Supabase, Razorpay)
+- 🏠 Built **PG Manager** — rent, day-based electricity split, UPI payments, deposit settlement, electricity anomaly alerts and an AI assistant over the PG's own data; [live demo](https://pg-manager-pi.vercel.app) on Vercel + Supabase with CI/CD and Docker
 - 🏗️ Built **Plumbline** for the Kaya AI Grand Challenge 2026 — a vision LLM reads site photos and deterministic rules check them against purchase orders, served over MCP
 - 🛠️ Built **DevPilot MCP** — chat with a code repository through 18 safe MCP tools, with approval before any change
 - 🎓 Rebuilt & upgraded an **IITM BS Degree Assistant** — a RAG chatbot over the Sep 2026 grading document, student handbook & course docs, with multi-LLM fallback (OpenAI, Gemini, Groq), deployed on Streamlit
@@ -59,7 +59,7 @@
 
 | Project | Description | Tech | Link |
 | --- | --- | --- | --- |
-| **PG Manager** | Software for running a PG or hostel — rent and the room's electricity split by the days each person stayed, UPI payments through Razorpay, cash and part payments recorded by managers, move-out deposit settlement checked in the database, complaints, menu and notices, and a public page to book a visit; Postgres row-level security keeps every PG's data apart | Next.js, TypeScript, Supabase, PostgreSQL, Razorpay, Tailwind | [GitHub](https://github.com/KD-kaustubh/pg-manager) |
+| **PG Manager** | Software for running a PG or hostel — rent and the room's electricity split by the days each person stayed, UPI payments through Razorpay, cash and part payments recorded by managers, move-out deposit settlement checked in the database, complaints, menu and notices, and a public page to book a visit; electricity anomaly alerts (robust z-score) and an "Ask your PG" assistant that answers through read-only tools under row-level security; CI/CD with GitHub Actions and Docker | Next.js, TypeScript, Supabase, PostgreSQL, Razorpay, LLM tool calling, GitHub Actions, Docker | [Live](https://pg-manager-pi.vercel.app) · [GitHub](https://github.com/KD-kaustubh/pg-manager) |
 | **Examination Management Portal** | Role-based portal for slot-based exams like vivas and practicals — admins set up exams and weighted rubrics, examiners publish slots and evaluate, students book slots and view results; Redis caching and Celery jobs for email reminders, monthly reports and CSV exports | Flask, Vue.js, JWT, SQLAlchemy, PostgreSQL, Redis, Celery | [Live](https://emp-portal-1i4w.onrender.com) · [GitHub](https://github.com/KD-kaustubh/examination-management-portal_v2) |
 | **QuizMaster Platform** | Role-based quiz platform with authentication, timed tests, scheduling and performance analytics | Flask, Vue.js, SQLite | [Live](https://quizmaster-application.onrender.com) · [GitHub](https://github.com/KD-kaustubh/Quizmaster_Application) |
 | **Vehicle Parking Management** | Parking management system with real-time slot tracking, REST APIs, reservations and automated billing | Flask, Vue.js, SQLAlchemy, SQLite | [Live](https://vehicle-parking-app-6vcv.onrender.com) · [GitHub](https://github.com/KD-kaustubh/APP_DEV_2-PROJECT) |
